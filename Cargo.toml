@@ -1,0 +1,13 @@
+[package]
+name = "warebot"
+version = "0.1.0"
+edition = "2021"
+description = "A warehouse robot simulation I am building while learning Rust"
+license = "MIT"
+
+[dependencies]
+# Intentionally zero dependencies: everything (math, lidar, mapping, planning, control, rendering) is hand-written.
+
+[profile.release]
+opt-level = 3
+lto = true
